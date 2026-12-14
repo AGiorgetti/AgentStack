@@ -8,8 +8,8 @@ Classify locally; do not spawn a classifier. Select the least expensive availabl
 | --- | --- | --- | --- |
 | `scan` | Discovery, evidence, logs, mechanical comparison | `gpt-6-luna` | `low` -> `medium` -> `high` -> `xhigh` for synthesis |
 | `scoped` | Bounded implementation, debugging, tests, docs | `gpt-6-luna` -> `gpt-6.1-terra` -> `gpt-6.2-sol` | `medium` -> `high` -> `xhigh` for edge cases |
-| `deep` | Architecture, cross-cutting diagnosis, security/correctness | `gpt-6-luna` -> `gpt-6.1-terra` -> `gpt-6.2-sol` -> `gpt-6.2-astra` | `medium` -> `high` -> `xhigh` |
-| `verify` | Independent acceptance review | `gpt-6-luna` -> `gpt-6.1-terra` ->`gpt-6.2-sol` -> `gpt-6.2-astra` | `medium` -> `high` -> `xhigh` for high-risk work |
+| `deep` | Architecture, cross-cutting diagnosis, security/correctness | `gpt-6-luna` -> `gpt-6.1-terra` -> `gpt-6.2-sol` -> `gpt-6.3-astra` | `medium` -> `high` -> `xhigh` |
+| `verify` | Independent acceptance review | `gpt-6-luna` -> `gpt-6.1-terra` ->`gpt-6.2-sol` -> `gpt-6.3-astra` | `medium` -> `high` -> `xhigh` for high-risk work |
 | `inherit` | Work where parent context and identical capabilities matter more than specialization | Parent model | Parent effort |
 
 For the `inherit` route, omit per-spawn model and effort overrides. Codex can still apply `[agents]` defaults or settings from a selected custom agent. Use the current session's tool schema to check which overrides are available. [Custom agents and configuration precedence](https://learn.chatgpt.com/docs/agent-configuration/subagents#custom-agents)
